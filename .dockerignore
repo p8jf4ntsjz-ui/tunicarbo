@@ -1,0 +1,7 @@
+node_modules
+.git
+.gitignore
+*.log
+dist
+tunicarbo-frontend/node_modules
+backend/data/uploads

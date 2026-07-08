@@ -1,0 +1,14 @@
+services:
+  tunicarbo:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - tunicarbo_data:/app/backend/data
+    environment:
+      - PORT=3000
+      - JWT_SECRET=${JWT_SECRET:-change-me-in-production}
+    restart: unless-stopped
+
+volumes:
+  tunicarbo_data:
